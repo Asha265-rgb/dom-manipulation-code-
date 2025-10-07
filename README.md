@@ -1,2 +1,1 @@
-# dom-manipulation-code-
-dom manipulation code practise
+country -info page practice 
